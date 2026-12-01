@@ -430,7 +430,7 @@ cd apps/api && go run ./cmd/wpmgr
 cd apps/web && pnpm dev
 
 # Regenerate OpenAPI client after schema changes
-go generate ./internal/api/gen/...
+(cd apps/api && go generate ./internal/api/gen/...)
 pnpm -C packages/openapi-client generate
 ```
 
